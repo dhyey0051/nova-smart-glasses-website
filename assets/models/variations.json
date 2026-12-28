@@ -1,0 +1,302 @@
+[
+  {
+    "group": "Professional",
+    "name": "Graphite",
+    "hex": "#161920",
+    "temple": "#1D2128"
+  },
+  {
+    "group": "Professional",
+    "name": "Carbon black",
+    "hex": "#0B0D0E",
+    "temple": "#101114"
+  },
+  {
+    "group": "Professional",
+    "name": "Slate",
+    "hex": "#383E47",
+    "temple": "#303640"
+  },
+  {
+    "group": "Professional",
+    "name": "Titanium",
+    "hex": "#777E86",
+    "temple": "#4C5259"
+  },
+  {
+    "group": "Professional",
+    "name": "Ink",
+    "hex": "#202D43",
+    "temple": "#182337"
+  },
+  {
+    "group": "Professional",
+    "name": "Espresso",
+    "hex": "#372923",
+    "temple": "#281E19"
+  },
+  {
+    "group": "Professional",
+    "name": "Gunmetal",
+    "hex": "#444B4D",
+    "temple": "#2D3437"
+  },
+  {
+    "group": "Professional",
+    "name": "Sandstone",
+    "hex": "#B0A18A",
+    "temple": "#817568"
+  },
+  {
+    "group": "Professional",
+    "name": "Blue steel",
+    "hex": "#485D70",
+    "temple": "#34485C"
+  },
+  {
+    "group": "Professional",
+    "name": "Obsidian violet",
+    "hex": "#3E2E4D",
+    "temple": "#2E2539"
+  },
+  {
+    "group": "Adult",
+    "name": "Champagne",
+    "hex": "#BFA481",
+    "temple": "#927B67"
+  },
+  {
+    "group": "Adult",
+    "name": "Pearl",
+    "hex": "#DBD7CF",
+    "temple": "#B9B5AC"
+  },
+  {
+    "group": "Adult",
+    "name": "Forest",
+    "hex": "#1D4131",
+    "temple": "#163225"
+  },
+  {
+    "group": "Adult",
+    "name": "Wine",
+    "hex": "#622C3E",
+    "temple": "#422132"
+  },
+  {
+    "group": "Adult",
+    "name": "Ocean",
+    "hex": "#1A6171",
+    "temple": "#154E5D"
+  },
+  {
+    "group": "Adult",
+    "name": "Copper",
+    "hex": "#BB7650",
+    "temple": "#85553D"
+  },
+  {
+    "group": "Adult",
+    "name": "Walnut",
+    "hex": "#714D38",
+    "temple": "#503725"
+  },
+  {
+    "group": "Adult",
+    "name": "Smoke",
+    "hex": "#74747A",
+    "temple": "#54545A"
+  },
+  {
+    "group": "Adult",
+    "name": "Olive",
+    "hex": "#626347",
+    "temple": "#4B4F37"
+  },
+  {
+    "group": "Adult",
+    "name": "Midnight ink",
+    "hex": "#171C37",
+    "temple": "#14182A"
+  },
+  {
+    "group": "Active",
+    "name": "Cobalt",
+    "hex": "#244BBF",
+    "temple": "#132B78"
+  },
+  {
+    "group": "Active",
+    "name": "Signal red",
+    "hex": "#BE3434",
+    "temple": "#862A2D"
+  },
+  {
+    "group": "Active",
+    "name": "Volt",
+    "hex": "#B3D528",
+    "temple": "#768F21"
+  },
+  {
+    "group": "Active",
+    "name": "Arctic",
+    "hex": "#78C5DB",
+    "temple": "#4894AD"
+  },
+  {
+    "group": "Active",
+    "name": "Tangerine",
+    "hex": "#E57E35",
+    "temple": "#B6541E"
+  },
+  {
+    "group": "Active",
+    "name": "Ultraviolet",
+    "hex": "#6945BE",
+    "temple": "#473393"
+  },
+  {
+    "group": "Active",
+    "name": "Jade",
+    "hex": "#178E65",
+    "temple": "#146C4D"
+  },
+  {
+    "group": "Active",
+    "name": "Neon pink",
+    "hex": "#CB4391",
+    "temple": "#8A2861"
+  },
+  {
+    "group": "Active",
+    "name": "Electric blue",
+    "hex": "#37A3EF",
+    "temple": "#1E6DA4"
+  },
+  {
+    "group": "Active",
+    "name": "Goldenrod",
+    "hex": "#D6B139",
+    "temple": "#967923"
+  },
+  {
+    "group": "Youth",
+    "name": "Sky blue",
+    "hex": "#A5D2EE",
+    "temple": "#6AA7CE"
+  },
+  {
+    "group": "Youth",
+    "name": "Soft lilac",
+    "hex": "#C1AADF",
+    "temple": "#937BBD"
+  },
+  {
+    "group": "Youth",
+    "name": "Bubblegum",
+    "hex": "#E8A3C2",
+    "temple": "#CB739C"
+  },
+  {
+    "group": "Youth",
+    "name": "Pistachio",
+    "hex": "#B7D4A3",
+    "temple": "#86A971"
+  },
+  {
+    "group": "Youth",
+    "name": "Buttercream",
+    "hex": "#F4D991",
+    "temple": "#D0B460"
+  },
+  {
+    "group": "Youth",
+    "name": "Apricot",
+    "hex": "#EFBA8A",
+    "temple": "#D0925A"
+  },
+  {
+    "group": "Youth",
+    "name": "Cherry",
+    "hex": "#CC4154",
+    "temple": "#9B2B3D"
+  },
+  {
+    "group": "Youth",
+    "name": "Mint",
+    "hex": "#A8DED2",
+    "temple": "#71BBA7"
+  },
+  {
+    "group": "Youth",
+    "name": "Denim",
+    "hex": "#597EAF",
+    "temple": "#41628E"
+  },
+  {
+    "group": "Youth",
+    "name": "Lavender dusk",
+    "hex": "#A48DBD",
+    "temple": "#75688E"
+  },
+  {
+    "group": "Everyday",
+    "name": "Rose gold",
+    "hex": "#CF9B92",
+    "temple": "#A76C69"
+  },
+  {
+    "group": "Everyday",
+    "name": "Frost",
+    "hex": "#D3E3E7",
+    "temple": "#A8BFC5"
+  },
+  {
+    "group": "Everyday",
+    "name": "Sage",
+    "hex": "#8EA78F",
+    "temple": "#6D876E"
+  },
+  {
+    "group": "Everyday",
+    "name": "Ivory",
+    "hex": "#E5DEC8",
+    "temple": "#BFB29A"
+  },
+  {
+    "group": "Everyday",
+    "name": "Plum",
+    "hex": "#774168",
+    "temple": "#57324D"
+  },
+  {
+    "group": "Everyday",
+    "name": "Teal",
+    "hex": "#377E7A",
+    "temple": "#2C5D5D"
+  },
+  {
+    "group": "Everyday",
+    "name": "Bronze",
+    "hex": "#856849",
+    "temple": "#55432F"
+  },
+  {
+    "group": "Everyday",
+    "name": "Soft coral",
+    "hex": "#D78474",
+    "temple": "#B36557"
+  },
+  {
+    "group": "Everyday",
+    "name": "Shadow",
+    "hex": "#4C4855",
+    "temple": "#34313C"
+  },
+  {
+    "group": "Everyday",
+    "name": "Silver",
+    "hex": "#A9ADB1",
+    "temple": "#74777D"
+  }
+]

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOVA — See beyond.</title>
+<meta name="description" content="NOVA, a concept in wearable augmented reality. Explore the optics, hardware and everyday experience.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="v5.css"><link rel="stylesheet" href="type7.css"></head>
+<body>
+<header class="header"><a class="wordmark" href="#top" aria-label="NOVA home">N<span class="logo-o">O</span>VA<span class="dot">.</span></a><nav aria-label="Main navigation"><a href="#design" data-preview="design">Design<span class="nav-arrow"> ↗</span></a><a href="#inside" data-preview="inside">Inside<span class="nav-arrow"> ↗</span></a><a href="#experience" data-preview="experience">Experience<span class="nav-arrow"> ↗</span></a><div class="link-preview" aria-hidden="true"><img id="preview-image" src="assets/product.webp" alt=""><div><span id="preview-kicker">NOVA / DESIGN</span><strong id="preview-title">The object</strong></div></div></nav><a class="topcta" href="#product">Choose frames <span>↗</span></a><button class="menu" aria-label="Toggle navigation" aria-expanded="false">Menu +</button></header>
+<canvas id="pixels" aria-hidden="true"></canvas><main id="top">
+<section class="hero-journey" aria-label="Interactive NOVA eyewear introduction">
+<span class="experience-anchor" id="experience" aria-hidden="true"></span>
+<div class="hero">
+  <div class="hero-photo"><canvas id="portrait" role="img" aria-label="Cursor-controlled video portrait of a model wearing NOVA smart glasses"></canvas></div>
+  <div class="rise-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="hero-type"><p class="eyebrow"><span class="signal"></span> NOVA / INTELLIGENT EYEWEAR</p><h1>See<br>what’s<br><em>next<span>.</span></em></h1><p class="intro">Smart eyewear that keeps<br>the world in focus.</p><a href="#experience" class="hero-button">Enter camera view <span>↗</span></a></div>
+  <div class="gaze-ui"><div class="gaze-cross" aria-hidden="true"><i></i><i></i><i></i><i></i><b id="gaze-dot"></b></div><p><span class="gaze-led"></span> LIVE PORTRAIT</p><strong>Move your cursor.</strong><span id="gaze-coords">The model follows you.</span></div>
+  <div id="orbit-wrap" aria-hidden="true"><svg id="lens-orbit" viewBox="0 0 420 420"><defs><path id="orbit-top" d="M 210,210 m -175,0 a 175,175 0 1,1 350,0 a 175,175 0 1,1 -350,0"/><path id="orbit-bottom" d="M 210,210 m -195,0 a 195,195 0 1,0 390,0 a 195,195 0 1,0 -390,0"/></defs><circle cx="210" cy="210" r="158" fill="none" stroke="currentColor" stroke-width=".65" stroke-dasharray="3 8"/><circle cx="210" cy="210" r="195" fill="none" stroke="currentColor" stroke-width=".5"/><g id="orbit-spin"><text><textPath href="#orbit-top" startOffset="0%">NOVA OPTICS  /  SEE BEYOND  /  NOVA OPTICS  /  SEE BEYOND  /  </textPath></text><text class="small-orbit"><textPath href="#orbit-bottom" startOffset="6%">TRANSPARENT DISPLAY  •  INTELLIGENCE IN VIEW  •  TRANSPARENT DISPLAY  •  INTELLIGENCE IN VIEW  • </textPath></text></g><path d="M210 42v20 M210 358v20 M42 210h20 M358 210h20" stroke="currentColor" stroke-width="2" fill="none"/></svg></div>
+  <div class="lens-edge" aria-hidden="true"></div>
+  <div class="experience lens-pov" id="lens-view">
+ <div class="pov-photo"><video id="hudFilm" muted playsinline loop preload="auto" poster="assets/pov.webp"></video></div>
+<div class="hudType"><div class="eyebrow">03 / Through your eyes</div><h2>Your personal <em>AI</em><br>to explore the world<br><i>your way.</i></h2><button id="hudToggle">Hide text</button></div></div>
+<canvas id="glitches" aria-hidden="true"></canvas>
+
+<canvas id="film-grain" aria-hidden="true"></canvas>
+  <div class="hero-footer"><span id="hero-phase">SCROLL TO EXPLORE</span><span class="scroll-indicator">SCROLL TO EXPLORE <span>↓</span></span></div>
+</div></section>
+<div class="design-track"><span id="design" aria-hidden="true"></span><section class="manifesto" id="object-scene" aria-label="First-person experience ribbon"><canvas id="pov-stream" aria-label="Looping photographs and real first-person video of walking and cycling"></canvas><div class="manifesto-title"><span class="eyebrow">01 / The object</span><h2>Less<br>device.<br><em>More</em><br><em>world.</em></h2></div><div class="manifesto-copy"><p>Natural proportions. A precise graphite silhouette. Clear lenses keep the real world in view.</p><p class="manifesto-small">Technology, worn differently.</p><button type="button" id="stream-control" aria-label="Pause POV ribbon">Pause motion</button></div></section></div>
+<section id="inside" class="engineering">
+ <div class="sticky">
+  <div class="tech-heading"><p class="eyebrow"><span class="signal"></span> 02 / Engineered from within</p><h2 id="stageTitle">Nothing unnecessary.</h2><p id="stageText">A single silhouette. Every detail serves a purpose.</p></div>
+  <canvas id="gl" tabindex="0" aria-label="Photorealistic smart glasses disassembly; scroll or press the left and right arrow keys to explore"></canvas>
+  <div class="model-fallback" hidden><img src="assets/product.webp" alt="NOVA graphite smart glasses"></div>
+  <div id="callouts" class="callouts" aria-label="Components">
+   <button data-group="lens" class="callout"><i></i><span>01 / Waveguide optics</span><small>Transparent optical stack</small></button>
+   <button data-group="camera" class="callout"><i></i><span>02 / Vision sensors</span><small>Corner camera modules</small></button>
+   <button data-group="board" class="callout"><i></i><span>03 / Logic board</span><small>On-device processing</small></button>
+   <button data-group="battery" class="callout"><i></i><span>04 / Power cells</span><small>Integrated in each temple</small></button>
+   <button data-group="speaker" class="callout"><i></i><span>05 / Open-ear audio</span><small>Directional speaker drivers</small></button>
+   <button data-group="hinge" class="callout"><i></i><span>06 / Titanium hinges</span><small>Precision mechanical joint</small></button>
+  </div>
+  <div class="stage-nav"><button data-stage="0" aria-current="true">Assembled</button><button data-stage="1">Exploded view</button><button data-stage="2">Reassembled</button></div>
+ </div>
+</section>
+
+<section id="graphite" class="object-reveal studio">
+<div class="eyebrow">03 / The design — graphite and beyond</div>
+<h2>Your skin for <span id="typed"></span><i aria-hidden="true"></i></h2>
+<video id="skins" loop muted playsinline preload="metadata"></video>
+<div class="transport"><button id="playSkin">Pause</button><div class="stepper"><button id="prevSkin" aria-label="Previous skin">←</button><output id="skinCount" aria-live="off"></output><button id="nextSkin" aria-label="Next skin">→</button></div><button id="trySkin">Select this skin ↘</button></div>
+</section>
+<section id="product" class="boutique">
+<div class="display"><img id="framePhoto" src="assets/product.webp" alt="NOVA graphite"><div id="frameViews"><button id="front">Product</button><button id="worn">On face</button></div></div>
+<div class="config"><div class="eyebrow">04 / Make it yours</div><h2>NOVA<span>.</span></h2>
+<div class="pick"><label for="frame">Frame</label><select id="frame"><option>Studio Square</option><option>Classic Curve</option><option>Skin Edition</option></select></div>
+<p id="frameNote"></p><div class="pick"><span>Finish</span><strong id="finish"></strong></div>
+<div id="finishes"></div>
+<button id="saveFrame">Save configuration <span>↓</span></button><small>Concept collection · Purchases aren’t available yet.</small></div></section>
+</main>
+<footer><a class="wordmark" href="#top">NOVA<span class="dot">.</span></a><span>Wear the future. See the present.</span><a href="#top">Back to top ↑</a></footer>
+<script src="frames.js"></script><script src="cinema.js"></script><script src="app.js"></script><script src="portrait-frames.js"></script><script src="hero-motion.js"></script>
+<script src="studio.js"></script><script src="ribbon.js"></script><script src="type7.js"></script></body></html>
+
+
+
+
+

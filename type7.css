@@ -1,0 +1,52 @@
+@font-face{font-family:"Clash Display";src:url("assets/fonts/ClashDisplay.woff2") format("woff2");font-weight:200 700;font-style:normal;font-display:swap}
+@font-face{font-family:"General Sans";src:url("assets/fonts/GeneralSans.woff2") format("woff2");font-weight:200 700;font-style:normal;font-display:swap}
+
+:root{--display:"Clash Display",sans-serif;--editorial:"Clash Display",sans-serif;--spec:"General Sans",sans-serif;--copy:"General Sans",sans-serif}
+body,button,input,select,textarea,output{font-family:var(--copy)}
+/* Replace every prior UI type family, including technical labels and curved SVG text. */
+body :is(p,a,button,label,output,small,strong,select,option,span,div){font-family:inherit}
+body :is(.eyebrow,.hero-footer,.gaze-ui,.callout,.callout small,.studio .transport,.pick,.config small,.hudType button,.transport #trySkin,.stage-nav button,.pick select,.pick strong,#frameViews button){font-family:var(--copy)}
+body :is(.eyebrow,.hero-footer,.callout small,.config small){font-size:11px;letter-spacing:.085em;font-weight:500}
+body :is(.wordmark,.logo-o,.wordmark .dot){font-family:var(--display);font-weight:600;letter-spacing:-.055em}
+.header nav a,.header .topcta{font-weight:500;letter-spacing:0}
+.hero-journey .hero-type h1{font-family:var(--display);font-weight:500;font-size:clamp(65px,8.6vw,155px);letter-spacing:-.043em;line-height:.86}
+.hero-type h1 em,.manifesto-title h2 em{font:400 1em/.9 var(--display);letter-spacing:inherit;display:inline;color:inherit}
+.hero-type h1 em{color:#d7c6f9}
+.hero-type h1 em span{color:inherit}
+.hero-journey .intro{font-family:var(--copy);font-weight:400;font-size:clamp(14px,1.2vw,21px);line-height:1.45}
+#lens-orbit text{font-family:var(--copy);font-weight:500}
+.hudType h2{font:500 clamp(32px,4.2vw,80px)/.98 var(--display);letter-spacing:-.025em}
+.hudType em{font:600 1em/1 var(--display);color:#c88dff}
+.hudType i{font:400 1em/1 var(--display);color:#d9caff}
+.manifesto-title h2{font-family:var(--display);font-weight:600;font-size:min(7.1vw,12vh);letter-spacing:-.035em;line-height:.90}
+.manifesto-title h2 em{font-weight:400}
+.manifesto-copy p{font-family:var(--copy);font-weight:400;line-height:1.5}
+.tech-heading h2{font:500 clamp(30px,3.75vw,68px)/1.04 var(--display);letter-spacing:-.035em}
+.tech-heading p:last-child{font:400 15px/1.45 var(--copy)}
+.engineering .stage-nav button{font-family:var(--copy);font-weight:500}
+.callout span{font-size:12px;font-weight:600;letter-spacing:0}.callout small{font-size:10px;letter-spacing:.015em}
+.studio h2{font:500 clamp(50px,6vw,115px)/1.1 var(--display);letter-spacing:-.035em}
+.studio h2 #typed{font:400 .92em/1.1 var(--display);letter-spacing:-.035em;width:5.6em}
+.config h2{font:500 clamp(65px,8vw,142px)/1 var(--display);letter-spacing:-.055em}
+.pick select,.pick strong{font-size:16px;font-weight:500}
+.gaze-ui strong{font:500 20px/1.1 var(--display)}
+/* Animate intact word boxes, then the letters inside them, preserving line breaks. */
+.type-word{display:inline-block;white-space:nowrap}
+.type-glyph{display:inline-block;will-change:opacity,transform,clip-path;transition:none}
+[data-type="waiting"] .type-glyph{opacity:0;transform:translateY(.65em);clip-path:inset(100% 0 0 0)}
+[data-type="playing"] .type-glyph{animation:letter-in .66s cubic-bezier(.16,.84,.25,1) both;animation-delay:calc(var(--glyph)*23ms + var(--delay,0ms))}
+[data-type="done"] .type-glyph{opacity:1;transform:none;clip-path:none;will-change:auto}
+@keyframes letter-in{from{opacity:0;transform:translateY(.65em);clip-path:inset(100% 0 0 0)}to{opacity:1;transform:translateY(0);clip-path:inset(0 -15% -30% -15%)}}
+@media(max-width:800px){
+.hero-journey .hero-type h1{font-size:clamp(52px,11vw,86px);line-height:.88}
+.hero-type h1 em{margin-left:0.09em}
+.manifesto-title h2{font-size:min(11vw,54px)}
+.hudType h2{font-size:min(8vw,52px)}
+.studio h2{font-size:11vw}.studio h2 #typed{width:100%;height:1.2em}
+.tech-heading p:last-child{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.type-glyph{animation:none!important;opacity:1!important;transform:none!important;clip-path:none!important}}
+
+.hero-journey .hero-type h1>.type-word,.config h2>.type-word{color:inherit}
+.hero-journey .hero-type h1{letter-spacing:-.026em}
+.studio h2 .studio-lead{display:inline;font:inherit;letter-spacing:inherit}

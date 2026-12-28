@@ -1,0 +1,14 @@
+(()=>{"use strict";
+const canvas=document.getElementById('gl'),ctx=canvas.getContext('2d',{alpha:false}),wrap=document.querySelector('.sticky'),frames=window.NOVA_FRAMES||[];
+const loaded=new Map(),pending=new Map(),clamp=v=>Math.max(0,Math.min(1,v));let current=-1,desired=0,direction=1,focus='',lastW=0,lastH=0;
+function frameSrc(i){return frames[i]}
+function fetchFrame(i){if(i<0||i>=frames.length||loaded.has(i)||pending.has(i))return;const image=new Image();pending.set(i,image);image.onload=()=>{pending.delete(i);loaded.set(i,image);if(loaded.size>42){let ids=[...loaded.keys()].sort((a,b)=>Math.abs(a-desired)-Math.abs(b-desired));for(const k of ids.slice(38))loaded.delete(k)}if(Math.abs(i-desired)<=Math.abs(current-desired)||current===-1)render()};image.onerror=()=>pending.delete(i);image.src=frameSrc(i)}
+function draw(img){const vw=canvas.clientWidth,vh=canvas.clientHeight;if(!vw||!vh||!img)return;let dpr=Math.min(2,devicePixelRatio||1);if(canvas.width!==Math.round(vw*dpr)||canvas.height!==Math.round(vh*dpr)){canvas.width=Math.round(vw*dpr);canvas.height=Math.round(vh*dpr)}let w=canvas.width,h=canvas.height,iw=img.naturalWidth,ih=img.naturalHeight;let ratio=Math.min(w/iw,h/ih),dw=iw*ratio,dh=ih*ratio,dx=(w-dw)/2,dy=(h-dh)/2;ctx.fillStyle='#d8d7d2';ctx.fillRect(0,0,w,h);ctx.drawImage(img,dx,dy,dw,dh);const positions=window.NOVA_POINTS||{};for(let el of document.querySelectorAll(".callout")){let p=positions[el.dataset.group];if(!p)continue;let px=(dx+p[0]*dw)/dpr,py=(dy+p[1]*dh)/dpr;let r=el.getBoundingClientRect(),pr=canvas.getBoundingClientRect(),cx=r.left-pr.left+r.width/2,cy=r.top-pr.top+r.height/2,ox=px-cx,oy=py-cy;el.style.setProperty("--line-length",Math.hypot(ox,oy)+"px");el.style.setProperty("--line-angle",Math.atan2(oy,ox)+"rad")};let point=positions[focus];if(point&&desired>frames.length*.90){let x=dx+point[0]*dw,y=dy+point[1]*dh;ctx.strokeStyle='#8260e7';ctx.lineWidth=2*dpr;ctx.beginPath();ctx.arc(x,y,20*dpr,0,Math.PI*2);ctx.stroke();ctx.fillStyle='#8260e7';ctx.beginPath();ctx.arc(x,y,3*dpr,0,Math.PI*2);ctx.fill()}
+}
+function render(){if(!loaded.size)return;let best=[...loaded.keys()].sort((a,b)=>Math.abs(a-desired)-Math.abs(b-desired))[0];current=best;draw(loaded.get(best))}
+function prepare(){fetchFrame(desired);for(let j=1;j<=10;j++){fetchFrame(desired+j*direction);if(j<=5)fetchFrame(desired-j*direction)}}
+function update(s){if(Number.isFinite(s.explosion)){let n=Math.round(clamp(s.explosion)*(frames.length-1));if(n!==desired){direction=n>desired?1:-1;desired=n;prepare();render()}}if(s.focus!==undefined&&s.focus!==focus){focus=s.focus;render()}}
+window.NovaModel={update,reset(){focus='';render()}};
+fetchFrame(0);fetchFrame(Math.max(0,frames.length-1));for(let i=1;i<Math.min(9,frames.length);i++)fetchFrame(i);window.addEventListener('resize',render);
+})();
+
