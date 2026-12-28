@@ -16,7 +16,27 @@
 - **33 finishes:** a motion-led visual collection with playback controls.
 - **Make it yours:** frame selection and saved WebP look, locally in your browser.
 
-![Product concept](assets/product.webp)
+## Visual gallery
+
+### Product and first-person experience
+
+| Smart-eyewear concept | First-person experience |
+| :---: | :---: |
+| <img src="assets/product.webp" alt="NOVA product concept" width="440"> | <img src="assets/pov.webp" alt="NOVA first-person experience preview" width="440"> |
+
+### Frame finishes
+
+Original preview stills from the 33-finish collection. Open the live demo to see the animated sequence.
+
+| Finish 01 | Finish 06 | Finish 12 |
+| :---: | :---: | :---: |
+| <img src="assets/reel/look01.webp" width="280" alt="NOVA finish 01"> | <img src="assets/reel/look06.webp" width="280" alt="NOVA finish 06"> | <img src="assets/reel/look12.webp" width="280" alt="NOVA finish 12"> |
+
+| Finish 18 | Finish 24 | Finish 33 |
+| :---: | :---: | :---: |
+| <img src="assets/reel/look18.webp" width="280" alt="NOVA finish 18"> | <img src="assets/reel/look24.webp" width="280" alt="NOVA finish 24"> | <img src="assets/reel/look33.webp" width="280" alt="NOVA finish 33"> |
+
+[Watch the HUD film](assets/reel/hud.mp4) · [Watch the complete finish film](assets/reel/skins.mp4) · [Explore the interactive website](https://nova-smart-glasses.festivegnome64.chatgpt.site)
 
 ## Built with
 
